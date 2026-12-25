@@ -31,7 +31,7 @@ https://club.ministryoftesting.com/t/99-things-you-can-do-to-become-a-better-sof
 https://club.ministryoftesting.com/t/club-posts-to-help-you-get-started-with-software-testing-and-qa/17183
 
 **Things to try in exploratory testing:**  
-https://www.ministryoftesting.com/articles/ab1cd85c?s_id=14840912 — concrete test ideas for when you're staring at a feature and don't know where to start
+https://www.ministryoftesting.com/insights/ab1cd85c?s_id=14840912 — concrete test ideas for when you're staring at a feature and don't know where to start
 
 **Questions to ask during grooming and planning:**  
 https://agiletester.ca/wp-content/uploads/2021/10/Feature-Chat-Sheet_v3.pdf — Janet Gregory's feature chat sheet for pulling out testable details early
@@ -40,7 +40,7 @@ https://agiletester.ca/wp-content/uploads/2021/10/Feature-Chat-Sheet_v3.pdf — 
 https://github.com/minimaxir/big-list-of-naughty-strings/blob/master/blns.txt — every weird input case you can think of, plus some you haven't
 
 **60 Powerful Heuristics:**  
-https://www.ministryoftesting.com/articles/60-powerful-heuristics-to-bust-a-testing-groove-with-by-simon-knight — Simon Knight's collection of testing shortcuts and rules of thumb
+https://www.ministryoftesting.com/insights/60-powerful-heuristics-to-bust-a-testing-groove-with-by-simon-knight — Simon Knight's collection of testing shortcuts and rules of thumb
 
 **Heuristic Test Strategy Model:**  
 https://www.satisfice.com/download/heuristic-test-strategy-model — James Bach's framework for thinking about what to test
@@ -48,11 +48,11 @@ https://www.satisfice.com/download/heuristic-test-strategy-model — James Bach'
 **Sources for Test Ideas:**  
 http://thetesteye.com/posters/TheTestEye_SourcesForTestIdeas.pdf — visual poster showing where good test ideas come from
 
-**Would Heu-Risk-It cards (Lena Wiberg):**  
-https://pejgan.se/WHRI.htm — card deck for exploring risk in group discussions
+**Would Heu-Risk-It cards and book (Lena Nyström):**  
+https://pejgan.se/WHRI.htm — card deck and its corresponding book for exploring risk in group discussions
 
 **TestSphere cards (Beren Van Daele):**  
-https://www.ministryoftesting.com/testsphere — another great card-based tool for test ideation
+https://www.ministryoftesting.com/collections/testsphere — another great card-based tool for test ideation
 
 ---
 
@@ -97,7 +97,7 @@ https://katrinatester.blogspot.com/2015/11/testing-for-non-testers-pathway.html 
 
 **Janet Gregory:** https://janetgregory.ca/blog/ — agile testing, whole team quality
 
-**Anne-Marie Charrett:** https://mavericktester.com/ — leadership, testing craft
+**Anne-Marie Charrett:** https://www.annemariecharrett.com/ — leadership, testing craft
 
 **Lisi Hocke:** https://www.lisihocke.com/ — exploratory testing, learning in public
 
@@ -142,10 +142,10 @@ https://www.youtube.com/@QualityUnfiltered - honest conversations about testing
 https://qualitytalks.co.uk/podcast - regular episodes about quality
 
 **Software Testing Unleashed:**
-https://www.richard-seidl.com/en/testing-unleashed - great conversations with giants in the industry
+https://www.richard-seidl.com/en/software-testing-unleashed/ - great conversations with giants in the industry
 
 **The Testing Show:**  
-https://qualitestgroup.com/insights/podcasts/ — testing discussion (currently inactive, but great back catalog)
+https://thetestingshow.libsyn.com/ — testing discussion (currently inactive, but great back catalog)
 
 **This Week in Quality:**
 https://www.ministryoftesting.com/podcasts/this-week-in-testing - Ministry of Testing weekly episode about all things testing
@@ -179,7 +179,7 @@ https://restful-booker.herokuapp.com/ — API designed for testing practice
 **Explore It! (Elisabeth Hendrickson):**  
 https://pragprog.com/titles/ehxta/explore-it/ — the definitive guide to exploratory testing
 
-**Signals & Levers (Elisabeth Hendrickson and Joel Tosi:**
+**Signals & Levers (Elisabeth Hendrickson and Joel Tosi):**
 https://signalsandlevers.com/ - systems thinking in a software context
 
 **Agile Testing (Janet Gregory and Lisa Crispin):**  
