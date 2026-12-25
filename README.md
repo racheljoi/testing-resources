@@ -1,6 +1,6 @@
 # Testing Resources
 
-Curated by [Rachel Kibler](https://racheljoi.com) — Senior Quality Engineer, international keynote speaker, and consultant.
+Curated by [Rachel Kibler](https://racheljoi.com) — software tester, developer advocate, and international speaker.
 
 This is the list I use and recommend.
 
@@ -103,11 +103,15 @@ https://katrinatester.blogspot.com/2015/11/testing-for-non-testers-pathway.html 
 
 **Maria Kedemo:** https://mkedemo.wordpress.com/ - deep dives into testing
 
+**Maaike Brinkhof:** https://www.maaikebrinkhof.nl/ - testing skills that always matter
+
 **Jesper Ottosen:** https://www.o2sn.dk/ - collaboration, leadership, and learning
 
 **James Thomas:** https://qahiccupps.blogspot.com/ — thoughtful testing commentary
 
-**Angie Jones:** http://angiejones.tech/ — test automation, Java, speaking
+**Angie Jones:** http://angiejones.tech/ — AI, test automation, Java, speaking
+
+**Vernon Richards:** https://typeshare.co/vernonrichards - AI, human side of testing
 
 **Richard Bradshaw:** https://thefriendlytester.co.uk/ — automation, testing philosophy (hasn't been updated in a while)
 
@@ -141,7 +145,7 @@ https://qualitytalks.co.uk/podcast - regular episodes about quality
 https://www.richard-seidl.com/en/testing-unleashed - great conversations with giants in the industry
 
 **The Testing Show:**  
-https://qualitestgroup.com/insights/podcasts/ — weekly testing discussion (currently inactive, but great back catalog)
+https://qualitestgroup.com/insights/podcasts/ — testing discussion (currently inactive, but great back catalog)
 
 **This Week in Quality:**
 https://www.ministryoftesting.com/podcasts/this-week-in-testing - Ministry of Testing weekly episode about all things testing
@@ -153,7 +157,7 @@ https://www.ministryoftesting.com/podcasts/into-the-motaverse - Ministry of Test
 https://www.moderntesting.org/ - modern testing conversations on a variety of topics
 
 **Beyond Quality:**
-https://www.youtube.com/playlist?list=PLNtskxLbZna6VDjH6hBhYm0mSZKPhX7Fi - research-based conversations about quality
+https://www.youtube.com/@beyond_quality - research-based conversations about quality
 
 ---
 
@@ -175,11 +179,17 @@ https://restful-booker.herokuapp.com/ — API designed for testing practice
 **Explore It! (Elisabeth Hendrickson):**  
 https://pragprog.com/titles/ehxta/explore-it/ — the definitive guide to exploratory testing
 
+**Signals & Levers (Elisabeth Hendrickson and Joel Tosi:**
+https://signalsandlevers.com/ - systems thinking in a software context
+
 **Agile Testing (Janet Gregory and Lisa Crispin):**  
 https://agiletester.ca/agile-testing/ — comprehensive guide to testing in agile teams
 
 **Agile Testing Condensed (Janet Gregory and Lisa Crispin):**  
 https://leanpub.com/agiletesting-condensed — shorter, updated version
+
+**Effective Behavior-Driven Development (Gáspár Nagy and Seb Rose):**
+https://www.manning.com/books/effective-behavior-driven-development - how to get BDD right
 
 **A Practical Guide to Testing in DevOps (Katrina Clokie):**  
 https://leanpub.com/testingindevops — what testing looks like in modern continuous delivery environments
@@ -200,7 +210,8 @@ https://www.youtube.com/watch?v=vPYN1g8G4fg&list=PLOUKmSqExtAGGpOWNT4Z385e20stRB
 **HUSTEF:**
 https://www.youtube.com/@Hstqb_HTB - one of the largest testing conferences in Europe, their catalog is impressive
 
-*more to come*
+**Automation Testing with Joe Colantonio:**
+https://www.youtube.com/@JoeColantonio - a lot of automation but also tons of AI and human stuff
 
 ---
 
@@ -211,6 +222,9 @@ https://associationforsoftwaretesting.org/conference/ — Conference of the Asso
 
 **Agile Testing Days (Germany):**  
 https://agiletestingdays.com/ — one of the largest European testing conferences
+
+**HUSTEF:**
+https://hustef.com/ - another large European conference, moving towards AI-native
 
 **MoTaCon (formerly TestBash):**  
 https://www.ministryoftesting.com/motacon — Ministry of Testing's annual conference
